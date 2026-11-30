@@ -45,7 +45,7 @@
       gift: { q: 'Que souhaitez-vous faire ?', opts: [
         ['Offrir un bon cadeau', R('Un bon cadeau', 'Montant libre', 'Choisissez le montant de son tarif et indiquez-nous le soin : nous l\'écrirons sur le bon, en version numérique ou papier.', 'idees-cadeaux.html#bons-cadeaux', 'gift')],
         ['Composer un coffret', R('Une idée cadeau', 'Bon cadeau ou coffret à composer', 'Offrez un bon cadeau à montant libre, ou composez votre coffret de produits (−10 % dès 2 produits).', 'idees-cadeaux.html', 'gift')],
-        ['Venir à deux', R('Head Spa Duo', '1h · 180 €' + HS, 'Deux soins en simultané dans deux cabines, puis des retrouvailles pour le séchage et un thé. Rendez-vous à partir du 15 décembre.', 'head-spa.html')]
+        ['Venir à deux', R('Head Spa Duo', '1h · 180 €' + HS, 'Deux soins en simultané dans deux cabines, puis des retrouvailles pour le séchage et un thé ou un café. Rendez-vous à partir du 15 décembre.', 'head-spa.html')]
       ]}
     },
     headspa: {
@@ -65,8 +65,8 @@
       relax: relax,
       relaxTime: relaxTime,
       duo: { q: 'Quelle formule à deux ?', opts: [
-        ['Head Spa à deux', R('Head Spa Duo', '1h · 180 €' + HS, 'Deux soins en simultané dans deux cabines, puis des retrouvailles pour le séchage et un thé. Rendez-vous à partir du 15 décembre.', 'head-spa.html', '', 'Head Spa Duo')],
-        ['Head Spa à deux avec soin du visage', R('Head Spa Duo X Soin Visage', '1h30 · 240 €' + HS, 'Le Head Spa à deux avec soin du visage, en simultané dans deux cabines, puis des retrouvailles pour le séchage et un thé. Rendez-vous à partir du 15 décembre.', 'head-spa.html', '', 'Head Spa Duo X Soin Visage')]
+        ['Head Spa à deux', R('Head Spa Duo', '1h · 180 €' + HS, 'Deux soins en simultané dans deux cabines, puis des retrouvailles pour le séchage et un thé ou un café. Rendez-vous à partir du 15 décembre.', 'head-spa.html', '', 'Head Spa Duo')],
+        ['Head Spa à deux avec soin du visage', R('Head Spa Duo X Soin Visage', '1h30 · 240 €' + HS, 'Le Head Spa à deux avec soin du visage, en simultané dans deux cabines, puis des retrouvailles pour le séchage et un thé ou un café. Rendez-vous à partir du 15 décembre.', 'head-spa.html', '', 'Head Spa Duo X Soin Visage')]
       ]}
     }
   };
