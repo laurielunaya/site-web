@@ -258,7 +258,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (seasonActive) {
     window.lunayaSeason = { lastCall: lastCall };
     const seasonScript = document.createElement('script');
-    seasonScript.src = 'js/noel.js';
+    seasonScript.src = 'js/noel.js?v=20261224';
     document.body.appendChild(seasonScript);
   }
   /* ---------- pied de page : lien direct vers les bons cadeaux ---------- */
