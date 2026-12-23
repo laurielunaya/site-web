@@ -247,13 +247,13 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* ---------- contenus de fin d'année : chargés seulement du 1er novembre au 6 janvier ----------
-     Ajouter ?noel=1 (ou ?noel=fin pour le message du 15 au 25 décembre) à l'adresse d'une page pour prévisualiser. */
+     Ajouter ?noel=1 (ou ?noel=fin pour le message du 15 au 24 décembre à 17 h) à l'adresse d'une page pour prévisualiser. */
   const today = new Date();
   const noelParam = new URLSearchParams(window.location.search).get('noel');
   const seasonActive = today.getMonth() >= 10
     || (today.getMonth() === 0 && today.getDate() <= 6)
     || noelParam === '1' || noelParam === 'fin';
-  const lastCall = (today.getMonth() === 11 && today.getDate() >= 15 && today.getDate() <= 25)
+  const lastCall = (today.getMonth() === 11 && today.getDate() >= 15 && (today.getDate() < 24 || (today.getDate() === 24 && today.getHours() < 17)))
     || noelParam === 'fin';
   if (seasonActive) {
     window.lunayaSeason = { lastCall: lastCall };

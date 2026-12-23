@@ -1,5 +1,5 @@
 // Contenus de fin d'année : ce fichier n'est chargé par le site qu'entre le 1er novembre et le 6 janvier.
-// Du 15 au 25 décembre, le message "dernière ligne droite" remplace le message de saison.
+// Du 15 au 24 décembre à 17 h, le message "dernière ligne droite" remplace le message de saison.
 (function () {
   const lastCall = !!(window.lunayaSeason && window.lunayaSeason.lastCall);
 
@@ -18,7 +18,7 @@
     const eyebrow = lastCall ? 'Dernière ligne droite avant Noël' : 'Édition Fêtes de Noël';
     const title = lastCall ? 'Il est encore temps d\'offrir' : 'Des idées cadeaux pour Noël';
     const text = lastCall
-      ? 'Retrait possible <strong>jusqu\'au 25 décembre</strong> : les créneaux partent vite, réservez vos bons cadeaux dès maintenant.'
+      ? 'Retrait possible <strong>jusqu\'au 24 décembre à 17 h</strong> : les créneaux partent vite, réservez vos bons cadeaux dès maintenant.'
       : 'Bons cadeaux à montant libre, ou composez votre coffret de produits : −10 % dès 2 produits.';
     const sec = document.createElement('section');
     sec.style.cssText = 'padding-top:34px; padding-bottom:10px;';
@@ -49,7 +49,7 @@
       if (heroLede) {
         const p = document.createElement('p');
         p.className = 'last-call';
-        p.innerHTML = '<span aria-hidden="true">🎄</span> Noël approche : retrait possible jusqu\'au 25 décembre, les créneaux partent vite. Réservez vos bons cadeaux dès maintenant.';
+        p.innerHTML = '<span aria-hidden="true">🎄</span> Noël approche : retrait possible jusqu\'au 24 décembre à 17 h, les créneaux partent vite. Réservez vos bons cadeaux dès maintenant.';
         heroLede.insertAdjacentElement('afterend', p);
       }
     }
