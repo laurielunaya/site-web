@@ -1722,6 +1722,7 @@ body:has(#productBar:not([hidden])) .fab-dock {
 }
 .service-price { font-family: var(--ff-serif); font-size: 1.15rem; color: var(--brown-deep); font-weight: 600; white-space: nowrap; }
 .service-price.tbd { font-size: .78rem; font-style: italic; color: var(--brown-mist); font-weight: 400; }
+.service-price .price-per { display: block; font-family: var(--ff-sans); font-size: .64rem; font-weight: 400; color: var(--brown-mist); text-align: center; line-height: 1.3; }
 .service-book-link {
   display: inline-flex;
   align-items: center;
