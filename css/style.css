@@ -2253,7 +2253,7 @@ footer { padding: 80px 0 30px; }
 .hours-grid td.no { color: var(--brown-mist); opacity: .5; }
 .hours-grid tr.closed td:last-child { padding-left: 14px; }
 .hours-grid td:first-child { padding-right: 8px; }
-.hours-grid td.part { white-space: nowrap; }
+.hours-grid td.part { white-space: nowrap; padding-left: 5px; padding-right: 5px; font-size: .8rem; }
 .gift-choice-hint { width: 100%; font-size: .72rem; font-style: italic; color: var(--brown-mist); }
 .product-bar-basket { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; }
 .product-bar-sum { font-family: var(--ff-serif); font-size: 1rem; color: var(--brown-soft); }
