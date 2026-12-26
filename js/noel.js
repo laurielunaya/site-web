@@ -1,4 +1,4 @@
-// Contenus de fin d'année : ce fichier n'est chargé par le site qu'entre le 1er novembre et le 6 janvier.
+// Contenus de Noël : ce fichier n'est chargé par le site qu'entre le 1er novembre et le 24 décembre.
 // Du 15 au 24 décembre à 17 h, le message "dernière ligne droite" remplace le message de saison.
 (function () {
   const lastCall = !!(window.lunayaSeason && window.lunayaSeason.lastCall);
